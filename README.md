@@ -60,9 +60,19 @@ test("anchor", async () => {
 ```
 
 ## Installation
+You can install **anchor-bankrun** by using any of the following package managers:
 
+1. yarn
 ```
 yarn add anchor-bankrun
+```
+2. npm
+```
+npm install anchor-bankrun
+```
+3. pnpm
+```
+pnpm add anchor-bankrun
 ```
 
 ## Why is this a separate package?
